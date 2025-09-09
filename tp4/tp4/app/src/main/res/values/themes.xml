@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme -->
+    <style name="Base.Theme.Tp4" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customizações tema claro -->
+        <item name="colorPrimary">@color/fundo_tema_claro</item>
+        <item name="android:windowBackground">@color/fundo_tema_claro</item>
+    </style>
+
+    <style name="Theme.Tp4_Light" parent="Base.Theme.Tp4" />
+    <style name="Theme.Tp4" parent="Base.Theme.Tp4" />
+</resources>
